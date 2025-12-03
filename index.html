@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Blog de Viagens</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">TravelCo</a>
+      <nav class="main-nav">
+        <a href="#">Home</a>
+        <a href="#blog">Blog</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" aria-label="Capa">
+    <div class="container hero-content">
+      <h1>Explore. Escreva. Inspire.</h1>
+      <p>Compartilhe suas experiências de viagem com um post rápido.</p>
+    </div>
+  </section>
+
+  <main class="container" id="blog">
+    <div class="grid two-col">
+      <section class="card soft-bg">
+        <h3>Criar novo post</h3>
+
+        <form id="post-form" class="post-form">
+          <label for="titulo" class="label">Título</label>
+          <input id="titulo" name="titulo" type="text" placeholder="Título do post" required>
+
+          <label for="conteudo" class="label">Conteúdo</label>
+          <textarea id="conteudo" name="conteudo" placeholder="Conteúdo do post" required></textarea>
+
+          <div class="actions">
+            <button type="submit" class="btn btn-primary">Publicar</button>
+            <button type="button" id="limpar" class="btn btn-outline">Limpar</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="card">
+        <h3>Pré-visualização do post</h3>
+
+        <h2 id="titulo-renderizar" class="post-title">Título do post aparecerá aqui</h2>
+        <article id="conteudo-renderizar" class="post-body">O conteúdo do post aparecerá aqui após envio.</article>
+
+        <div class="api-note">
+          <small>Os dados são enviados para jsonplaceholder.typicode.com (simulação).</small>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer container">
+    <div class="footer-inner">
+      <span class="small">© 2025 TravelCo</span>
+      <nav class="footer-nav small">
+        <a href="#blog">Blog</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
